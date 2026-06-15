@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.green-page {
+  width: 100%;
+  min-height: 100vh;
+  background: url("/green.jpg") center center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.green-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(235, 241, 247, 0.82);
+}
+
+.green-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 60px 55px;
+}
+
+.green-content h1 {
+  font-size: 30px;
+  font-weight: 300;
+  color: #5c5c5c;
+  margin-bottom: 35px;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: -1px;
+  text-align: left;
+}
+
+.green-form {
+  width: 760px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 20px;
+}
+
+.green-form input,
+.green-form select {
+  width: 100%;
+  height: 72px;
+  border: 1px solid #d6d6d6;
+  border-radius: 12px;
+  padding: 0 22px;
+  background: #ffffff;
+  font-size: 14px;
+  color: #666;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.green-form input::placeholder {
+  color: #9a9a9a;
+}
+
+.green-form select {
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='12' viewBox='0 0 20 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 2L10 10L18 2' stroke='%2318A52A' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+}
+
+.privacy-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+  margin-bottom: 35px;
+}
+
+.privacy-section input {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.privacy-section label {
+  font-size: 14px;
+  color: #5f5f5f;
+  font-family: "Poppins", sans-serif;
+}
+
+.privacy-section span {
+  color: #16a532;
+  cursor: pointer;
+}
+
+.callback-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: none;
+  background: #12a62a;
+  color: white;
+  height: 70px;
+  padding: 0 35px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  transition: 0.3s;
+}
+
+.callback-btn:hover {
+  background: #0d9723;
+}
+
+.callback-btn span {
+  width: 34px;
+  height: 34px;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width:768px){
+
+  .green-page{
+    min-height:100%;
+    padding:50px 0;
+  }
+
+  .green-content{
+    padding:40px 15px;
+  }
+
+  .green-content h1{
+    font-size:34px;
+    margin-bottom:25px;
+    text-align:center;
+  }
+
+  .green-form{
+    width:100%;
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+
+  .green-form input,
+  .green-form select{
+    height:54px;
+    font-size:14px;
+    padding:0 15px;
+    border-radius:10px;
+  }
+
+  .privacy-section{
+    align-items:flex-start;
+    gap:10px;
+    margin-top:25px;
+    margin-bottom:25px;
+  }
+
+  .privacy-section input{
+    width:18px;
+    height:18px;
+    margin-top:2px;
+  }
+
+  .privacy-section label{
+    font-size:13px;
+    line-height:1.5;
+  }
+
+  .callback-btn{
+    width:100%;
+    height:54px;
+    justify-content:center;
+    font-size:14px;
+    padding:0 20px;
+  }
+
+  .callback-btn span{
+    width:28px;
+    height:28px;
+    font-size:12px;
+  }
+}

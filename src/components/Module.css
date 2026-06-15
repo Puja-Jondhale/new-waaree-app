@@ -1,0 +1,269 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  overflow-x:hidden;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   MODULE SECTION
+========================= */
+
+.module-section{
+  width:100%;
+  min-height:100%;
+  background:#f4f4f4;
+  position:relative;
+  overflow:hidden;
+  padding:90px 0;
+}
+
+.module-content{
+  width:100%;
+  max-width:1600px;
+  margin:0 auto;
+  padding:0 40px;
+  position:relative;
+  z-index:5;
+  text-align:center;
+}
+/* =========================
+   CURVE CIRCLES
+========================= */
+
+.circle-one{
+  position:absolute;
+  width:1550px;
+  height:1550px;
+  border:1px solid #d9edd9;
+  border-radius:50%;
+  top:-920px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.circle-two{
+  position:absolute;
+  width:1250px;
+  height:1250px;
+  border:1px solid #d9edd9;
+  border-radius:50%;
+  top:-700px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+/* =========================
+   SIDE IMAGES
+========================= */
+
+.module-img{
+  position:absolute;
+  width:170px;
+  height:170px;
+  object-fit:cover;
+  border-radius:22px;
+  z-index:2;
+}
+
+.img-1{
+  top:120px;
+  left:60px;
+}
+
+.img-2{
+  bottom:180px;
+  left:120px;
+}
+
+.img-3{
+  top:120px;
+  right:60px;
+}
+
+.img-4{
+  bottom:120px;
+  right:180px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.module-content{
+  width:100%;
+  padding:0 80px;
+  position:relative;
+  z-index:5;
+  text-align:center;
+}
+
+.module-content > h3 {
+  max-width: 900px;      /* optional */
+  margin: 0 auto 90px;
+  font-size: 30px;
+  line-height: 1.7;
+  font-weight: 300;
+  color: #5b5b5b;
+  text-align: center;    /* center the text */
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.module-cards-wrapper{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:70px;
+  flex-wrap:wrap;
+  margin-bottom:90px;
+}
+
+.module-card{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.module-card img{
+  width:75px;
+  margin-bottom:22px;
+}
+
+.module-card h3{
+  font-size:22px;
+  color:#444;
+  font-weight:400;
+  margin:0;
+}
+
+/* =========================
+   ARROWS
+========================= */
+
+.module-arrow{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  border:2px solid #1ab833;
+  background:transparent;
+  color:#1ab833;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.module-arrow:hover{
+  background:#1ab833;
+  color:#fff;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.know-btn{
+  background:#15b632;
+  color:#fff;
+  border:none;
+  padding:18px 28px;
+  border-radius:50px;
+  display:inline-flex;
+  align-items:center;
+  gap:15px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.btn-icon{
+  width:34px;
+  height:34px;
+  border:2px solid #fff;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+@media (max-width:768px){
+
+  .module-section{
+    padding:60px 15px;
+    min-height:100%;
+  }
+
+  /* Hide side images */
+  .module-img{
+    display:none;
+  }
+
+  /* Hide large circles */
+  .circle-one,
+  .circle-two{
+    display:none;
+  }
+
+  .module-content{
+    padding:0;
+  }
+
+  .module-content > h3{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:40px;
+  }
+
+  /* Cards */
+  .module-cards-wrapper{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-bottom:50px;
+  }
+
+  .module-card{
+    width:100%;
+  }
+
+  .module-card img{
+    width:55px;
+    margin-bottom:15px;
+  }
+
+  .module-card h3{
+    font-size:16px;
+    line-height:1.4;
+  }
+
+  /* Hide arrows on mobile */
+  .module-arrow{
+    display:none;
+  }
+
+  /* Button */
+  .know-btn{
+    padding:10px 10px;
+    font-size:15px;
+  }
+
+  .btn-icon{
+    width:30px;
+    height:30px;
+  }
+}

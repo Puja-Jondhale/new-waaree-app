@@ -1,0 +1,210 @@
+/* =========================
+   PLANET SECTION
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.planet-section{
+  width:100vw;
+  min-height: 100%;
+  background:#f8f8f8;
+  position:relative;
+  overflow:hidden;
+  padding:90px 0 110px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   ROUND LINES
+========================= */
+
+.circle-line{
+  position:absolute;
+  border:1px solid #d8f1db;
+  border-radius:50%;
+}
+
+.line-one{
+  width:1700px;
+  height:1700px;
+  left:-760px;
+  top:-300px;
+}
+
+.line-two{
+  width:1300px;
+  height:1300px;
+  left:-520px;
+  top:80px;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.planet-container{
+  width:100%;
+  padding:0 80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:70px;
+  position:relative;
+  z-index:5;
+}
+
+/* =========================
+   LEFT IMAGE
+========================= */
+
+.planet-image{
+  width:58%;
+}
+
+.planet-image img{
+  width:100%;
+  display:block;
+  object-fit:cover;
+}
+
+/* =========================
+   RIGHT CONTENT
+========================= */
+
+.planet-content{
+  width:42%;
+}
+
+.planet-content h2{
+  font-size:64px;
+  line-height:1.08;
+  font-weight:300;
+  color:#5a5a5a;
+  margin-bottom:36px;
+  letter-spacing:-2px;
+}
+
+.planet-content p{
+  font-size:22px;
+  line-height:1.8;
+  color:#666;
+  margin-bottom:45px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.planet-buttons{
+  display:flex;
+  gap:26px;
+  flex-wrap:wrap;
+}
+
+.green-btn{
+  height:72px;
+  padding:0 34px;
+  border:none;
+  border-radius:60px;
+  background:#10b63a;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.green-btn:hover{
+  background:#0da032;
+}
+
+.green-btn span{
+  width:38px;
+  height:38px;
+  border:2px solid #fff;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+@media (max-width:768px){
+
+  .planet-section{
+    width:100%;
+    height: 100%;
+    padding:60px 0;
+  }
+
+  .planet-container{
+    flex-direction:column;
+    padding:0 20px;
+    gap:35px;
+  }
+
+  .planet-image,
+  .planet-content{
+    width:100%;
+  }
+
+  .planet-image img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+
+  .planet-content{
+    text-align:center;
+  }
+
+  .planet-content h2{
+    font-size:34px;
+    line-height:1.15;
+    letter-spacing:-1px;
+    margin-bottom:20px;
+  }
+
+  .planet-content p{
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:30px;
+  }
+
+  .planet-buttons{
+    flex-direction:column;
+    gap:15px;
+    width:100%;
+  }
+
+  .green-btn{
+    width:100%;
+    height:56px;
+    justify-content:center;
+    padding:0 20px;
+    font-size:14px;
+  }
+
+  .green-btn span{
+    width:30px;
+    height:30px;
+  }
+
+  .line-one{
+    width:900px;
+    height:900px;
+    left:-550px;
+    top:-100px;
+  }
+
+  .line-two{
+    width:650px;
+    height:650px;
+    left:-380px;
+    top:100px;
+  }
+}

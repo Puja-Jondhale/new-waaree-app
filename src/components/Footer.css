@@ -1,0 +1,183 @@
+.footer{
+  width:100%;
+  background:#f7f7f7;
+  padding:50px 40px 0;
+  font-family:"Poppins",sans-serif;
+}
+
+.footer-top{
+  display:grid;
+  grid-template-columns:330px repeat(5,1fr);
+  gap:50px;
+  border-bottom:1px solid #d7d7d7;
+  padding-bottom:40px;
+}
+
+.footer-logo{
+  width:180px;
+  margin-bottom:40px;
+  text-align: left;
+}
+
+.footer-info{
+  margin-bottom:35px;
+}
+
+.footer-info h3{
+  color:#10b63a;
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:12px;
+  text-align: left;
+}
+
+.footer-info p{
+  color:#4d4d4d;
+  font-size:14px;
+  line-height:1.9;
+  text-align: left;
+}
+
+.footer-column{
+  display:flex;
+  flex-direction:column;
+}
+
+.footer-column h4{
+  color:#10b63a;
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:25px;
+  text-align: left;
+}
+
+.footer-column a{
+  text-decoration:none;
+  color:#4d4d4d;
+  font-size:14px;
+  line-height:3;
+  text-align: left;
+}
+
+.footer-column a:hover{
+  color:#10b63a;
+}
+
+.footer-bottom{
+  min-height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-top:1px solid #d8d8d8;
+}
+
+.social-area{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.social-area span{
+  color:#444;
+  font-size:16px;
+  font-weight:500;
+}
+
+.social-icons{
+  display:flex;
+  gap:14px;
+}
+
+.social-icons svg{
+  width:22px;
+  height:22px;
+  color:#10b63a;
+  cursor:pointer;
+}
+
+.copyright{
+  font-size:14px;
+  color:#444;
+}
+
+@media (max-width:768px){
+
+  .footer{
+    padding:40px 15px 20px;
+  }
+
+  .footer-top{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    padding-bottom:30px;
+  }
+
+  .footer-company{
+    width:100%;
+  }
+
+  .footer-logo{
+    width:140px;
+    margin-bottom:25px;
+  }
+
+  .footer-info{
+    margin-bottom:25px;
+  }
+
+  .footer-info h3{
+    font-size:16px;
+    margin-bottom:8px;
+  }
+
+  .footer-info p{
+    font-size:13px;
+    line-height:1.7;
+  }
+
+  .footer-column{
+    width:100%;
+  }
+
+  .footer-column h4{
+    font-size:16px;
+    margin-bottom:12px;
+  }
+
+  .footer-column a{
+    font-size:13px;
+    line-height:2.2;
+  }
+
+  .footer-bottom{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+    padding-top:20px;
+  }
+
+  .social-area{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .social-area span{
+    font-size:14px;
+  }
+
+  .social-icons{
+    gap:12px;
+  }
+
+  .social-icons svg{
+    width:20px;
+    height:20px;
+  }
+
+  .copyright{
+    font-size:12px;
+    line-height:1.6;
+  }
+}
